@@ -10,5 +10,6 @@ The following are the functional requirements
 9. The system should allow schedule of visitations
 10. The system should record donors visitation
 11. The system should record orphanage donations
+12. The system should display statistics of orphanage centers based on what they need
 
 
