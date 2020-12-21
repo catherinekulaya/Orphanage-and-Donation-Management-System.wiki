@@ -4,3 +4,4 @@ The following are the non-functional requirements
 3. Usability 
 4. Availability
 5. Reliability
+6. Security
