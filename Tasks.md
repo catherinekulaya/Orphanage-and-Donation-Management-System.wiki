@@ -15,9 +15,9 @@
 * Database design
  
 
-### 4. Implementation and Testing
-* Developing the proposed system
-* System testing 
+### 4. Implementation 
+* Development of the proposed system
+
 
 ### 5. System Testing
 * System testing
@@ -28,7 +28,7 @@
 ### 6. System Deployment
 * Installing the final product to the user
  
-### 7. System Maintanance
+### 7. System Maintenance
 * Bug fixes 
 
 ## Tasks Dependencies analysis through Gantt Chart
