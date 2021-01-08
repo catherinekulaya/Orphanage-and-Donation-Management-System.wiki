@@ -35,7 +35,7 @@
 
 From the below Gantt Chart the phase of ****System Testing**** is analyzed to be the critical path as it has sub-tasks which are dependent such that they result to delay of the preceding tasks completion
 
-![Gantt Chart](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/blob/main/Charts/Gantt%20Chart%20%26%20Task%20Dependencies.png)
+![Gantt Chart](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/blob/main/Charts/Gantt%20Chart%20%26%20Task%20Dependencies.jpg)
 
 
 
