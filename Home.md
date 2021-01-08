@@ -8,6 +8,11 @@ The system have two main core features:
  2. Manages orphanage center operations
 
 ### List of contents
- 1. [Functional Requirements](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Functional-Requirements)
- 2. [Non-Functional Requirements](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Non-Functional-Requirements)
+ 1. System Requirements
+       * [Functional Requirements](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Functional-Requirements)
+       * [Non-Functional Requirements](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Non-Functional-Requirements)
+ 2. System Design
+       * [Database Design](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Database-Design)
+
+
 
