@@ -32,7 +32,7 @@
 * Bug fixes 
 
 ## Tasks Dependencies
-
+![Gantt Chart](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/blob/main/Charts/Gantt%20Chart%20%26%20Task%20Dependencies.png)
 
 
 
