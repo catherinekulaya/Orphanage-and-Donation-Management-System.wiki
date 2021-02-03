@@ -13,5 +13,9 @@ The system have two main core features:
        * [Non-Functional Requirements](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Non-Functional-Requirements)
  2. System Design
        * [Database Design](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Database-Design)
+       * [System Architecture](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/System-architecture-of-Orphanage-and-Donation-Management-System)
+       * [Business Flow](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Business-Flow)
+       * [Activity Diagram](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Activity-diagram)
  3. [Possible Identified Risks and Strategies to Mitigate the Risks](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Risks)
+ 4. [Tasks](https://github.com/catherinekulaya/Orphanage-and-Donation-Management-System/wiki/Tasks)
 
